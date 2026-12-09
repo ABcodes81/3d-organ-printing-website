@@ -2,7 +2,7 @@
 
 A five-page informational website about 3D bioprinting and the future of organ transplants, built with HTML, CSS and JavaScript.
 
-**Author:** Abhishek Bhaleth
+**Author:** Abhishek 
 
 ## Pages
 - Home (`index.html`)
