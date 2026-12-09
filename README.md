@@ -22,4 +22,4 @@ A five-page informational website about 3D bioprinting and the future of organ t
 Open `index.html` in a browser. No install needed.
 
 ## Live site
-Add your GitHub Pages link here once it is switched on.
+https://abcodes81.github.io/3d-organ-printing-website/
